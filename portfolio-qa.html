@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio QA — Gabriel Jose Lauro Avanço</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-brand">Gabriel Lauro</a>
+  <ul class="nav-links">
+    <li><a href="#skills">Habilidades</a></li>
+    <li><a href="#projects">Projetos</a></li>
+    <li><a href="#experience">Experiência</a></li>
+    <li><a href="#contact">Contato</a></li>
+  </ul>
+  <a href="mailto:seuemail@email.com" class="nav-cta">Fale comigo</a>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="avatar" id="avatar-wrap">
+          <!-- Substitua pela sua foto: <img src="foto.jpg" alt="Sua foto" /> -->
+          <span id="avatar-initials">QA</span>
+        </div>
+        <div>
+          <div class="badge">
+            <span class="badge-dot"></span>
+            Disponível para oportunidades
+          </div>
+          <h1 class="hero-name">Olá, sou <em>Gabriel Lauro</em></h1>
+          <p class="hero-role">Quality Assurance Engineer</p>
+          <p class="hero-bio">
+            Analista de QA com experiência em testes manuais e automatizados. Focado em garantir a qualidade das entregas, reduzir retrabalho e fortalecer processos de qualidade em times ágeis.
+          </p>
+          <div class="hero-socials">
+            <a href="https://linkedin.com/in/seuusuario" target="_blank" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/seuusuario" target="_blank" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              GitHub
+            </a>
+            <a href="mailto:gabriel16lauro@gmail.com" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+              E-mail
+            </a>
+            <a href="curriculo.pdf" download class="social-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              Currículo
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HABILIDADES -->
+  <section id="skills">
+    <div class="container fade-in">
+      <p class="section-label">Habilidades</p>
+      <div class="skills-categories">
+        <div>
+          <p class="skill-group-title">Ferramentas de Automação</p>
+          <div class="skill-pills">
+            <span class="pill highlight">Cypress</span>
+            <span class="pill">Robot Framework</span>
+          </div>
+        </div>
+        <div>
+          <p class="skill-group-title">Testes de API e Performance</p>
+          <div class="skill-pills">
+            <span class="pill highlight">Postman</span>
+            <span class="pill highlight">Swagger</span>
+          </div>
+        </div>
+        <div>
+          <p class="skill-group-title">Gestão e Metodologias</p>
+          <div class="skill-pills">
+            <span class="pill">Azure DevOps</span>
+          </div>
+        </div>
+        <div>
+          <p class="skill-group-title">Outras Tecnologias</p>
+          <div class="skill-pills">
+            <span class="pill">SQL</span>
+            <span class="pill">Git</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">Java</span>
+            <span class="pill">Csharp</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section id="projects">
+    <div class="container fade-in">
+      <p class="section-label">Projetos</p>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <span class="project-type-tag">Automação E2E</span>
+          <h3>Suite de Testes com Cypress</h3>
+          <p>Automação completa dos fluxos críticos de um e-commerce: login, carrinho e checkout. Redução de 60% no tempo de regressão e integração com pipeline CI/CD via GitHub Actions.</p>
+          <div class="project-footer">
+            <span class="tech-tag">Cypress</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">GitHub Actions</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <span class="project-type-tag">Testes de API</span>
+          <h3>Cobertura de API REST</h3>
+          <p>Criação de coleções no Postman com mais de 200 cenários de teste para APIs de pagamento e autenticação. Execução automatizada com Newman e relatórios Allure.</p>
+          <div class="project-footer">
+            <span class="tech-tag">Postman</span>
+            <span class="tech-tag">Newman</span>
+            <span class="tech-tag">Allure</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <span class="project-type-tag">Performance</span>
+          <h3>Testes de Carga com JMeter</h3>
+          <p>Planejamento e execução de testes de carga para suportar picos de 10 mil usuários simultâneos. Identificação de gargalos e relatório executivo de resultados.</p>
+          <div class="project-footer">
+            <span class="tech-tag">JMeter</span>
+            <span class="tech-tag">Performance</span>
+            <span class="tech-tag">Relatórios</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <span class="project-type-tag">Mobile</span>
+          <h3>Automação Mobile com Appium</h3>
+          <p>Testes automatizados para aplicativo Android e iOS. Criação de framework de automação do zero com Page Object Model e integração em pipeline de entrega contínua.</p>
+          <div class="project-footer">
+            <span class="tech-tag">Appium</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Android</span>
+            <span class="tech-tag">iOS</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIÊNCIA -->
+  <section id="experience">
+    <div class="container fade-in">
+      <p class="section-label">Experiência</p>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-date">2023 — presente</div>
+          <div>
+            <p class="timeline-company">Nome da Empresa</p>
+            <p class="timeline-role">QA Engineer Pleno</p>
+            <p class="timeline-desc">Responsável pela estratégia de testes do produto principal. Implementação de automação E2E, revisão de critérios de aceite em refinamentos e treinamento de devs em testes unitários.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">2021 — 2023</div>
+          <div>
+            <p class="timeline-company">Empresa Anterior</p>
+            <p class="timeline-role">QA Analyst Júnior</p>
+            <p class="timeline-desc">Execução de testes manuais e funcionais, criação de casos de teste no TestRail e reporte de bugs no Jira. Participação ativa em cerimônias ágeis.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">2019 — 2021</div>
+          <div>
+            <p class="timeline-company">Primeiro Emprego</p>
+            <p class="timeline-role">Estagiário de QA</p>
+            <p class="timeline-desc">Suporte a testes manuais de regressão, documentação de bugs e validação de novas funcionalidades em ambiente de homologação.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contact">
+    <div class="container fade-in">
+      <p class="section-label">Contato</p>
+      <div class="contact-box">
+        <div>
+          <h2>Vamos trabalhar juntos?</h2>
+          <p>Aberta a novas oportunidades, projetos freelance e colaborações na área de qualidade de software.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:seuemail@email.com" class="contact-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+            seuemail@email.com
+          </a>
+          <a href="https://linkedin.com/in/seuusuario" target="_blank" class="contact-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            linkedin.com/in/seuusuario
+          </a>
+          <a href="https://github.com/seuusuario" target="_blank" class="contact-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+            github.com/seuusuario
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Desenvolvido com HTML, CSS & JS · <span id="year"></span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
